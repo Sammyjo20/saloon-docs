@@ -1,6 +1,6 @@
 # 🤠 Lawman
 
-Lawman is a [PestPHP](https://pestphp.com/) Plugin for SaloonPHP which allows you to easily write architecture tests for your API integrations with a focus on them being easy to write and easy to read. After all, if SaloonPHP makes our API integrations beautiful, the tests for them should be beautiful too, right?
+Lawman is a [PestPHP](https://pestphp.com/) Plugin for Saloon which allows you to easily write architecture tests for your API integrations with a focus on them being easy to write and easy to read. After all, if Saloon makes our API integrations beautiful, the tests for them should be beautiful too, right?
 
 Lawman is a third-party plugin written and maintained by [Jon Purvis](https://jonathanpurvis.co.uk) and gives you access to Expectations for your Connectors, Requests, Plugins, Authenticators, DTOs, Middleware and more, to ensure they stick to whichever architecture rules your application has.
 
@@ -11,7 +11,7 @@ One of the great things about Lawman is because it's a Pest plugin, it will work
 You can install the plugin using Composer. If you run the following command, it will install it as a dev dependency:
 
 ```bash
-composer require jonpurvis/lawman --dev
+composer require saloonphp/lawman --dev
 ```
 
 Lawman makes use of autoloading with Composer, so once you've installed the package, the Expectations should appear as you type!
@@ -145,7 +145,7 @@ Lawman ships with a PHPStan extension so expectations like `toBeSaloonConnector(
 
 ```neon
 includes:
-    - vendor/jonpurvis/lawman/extension.neon
+    - vendor/saloonphp/lawman/extension.neon
 ```
 
 ### Available Expectations
@@ -268,15 +268,15 @@ Lawman currently provides **78** Expectations.
 
 ### Contributing
 
-Contributions to Lawman are welcome! If you can think of an Expectation that would be useful for others to utilise in their tests, please submit a PR on GitHub. Please see [CONTRIBUTING.md](https://github.com/JonPurvis/lawman/blob/master/CONTRIBUTING.md). The only real rules are:
+Contributions to Lawman are welcome! If you can think of an Expectation that would be useful for others to utilise in their tests, please submit a PR on GitHub. Please see [CONTRIBUTING.md](https://github.com/saloonphp/lawman/blob/master/CONTRIBUTING.md). The only real rules are:
 
 * All Expectations must have a test to cover it
 * A new Fixture class should be added for every new Expectation
 
 If you just follow how previous Expectations are done, then you should be good.
 
-To report a security vulnerability, please see [SECURITY.md](https://github.com/JonPurvis/lawman/blob/master/SECURITY.md).
+To report a security vulnerability, please see [SECURITY.md](https://github.com/saloonphp/lawman/blob/master/SECURITY.md).
 
 #### Reporting an Issue
 
-If you do spot an issue with Lawman, please open an issue on GitHub: [JonPurvis/lawman](https://github.com/JonPurvis/lawman).
+If you do spot an issue with Lawman, please open an issue on GitHub: [saloonphp/lawman](https://github.com/saloonphp/lawman).
