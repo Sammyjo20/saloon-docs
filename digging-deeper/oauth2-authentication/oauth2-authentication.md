@@ -92,6 +92,7 @@ class SpotifyConnector extends Connector
 
 {% hint style="info" %}
 Each of the endpoint methods, like `setAuthorizeEndpoint`on the OAuthConfig class support full URLs if you need to overwrite the base URL on the connector however you may just use the endpoint if the base URL is the same.
+When using a full URL, you will also have to call `setAllowBaseUrlOverride()`.
 {% endhint %}
 
 #### Overwriting the OAuth2 config
